@@ -1,0 +1,6 @@
+RecordCode,Department,ReportDate,Severity,WaitMinutes
+H-2001,Emergency,2026-12-01,Critical,12
+H-2002,Cardiology,2026-12-01,Routine,25
+H-2003,Emergency,2026-12-02,High,18
+H-2004,Neurology,2026-12-02,Routine,31
+H-2005,Emergency,2026-12-03,Critical,9
