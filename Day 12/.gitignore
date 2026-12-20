@@ -1,0 +1,114 @@
+﻿
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio cache and temporary files
+*.cache
+*.tmp
+*.temp
+*.log
+
+# Visual Studio extensions
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# .NET generated files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+GeneratedFiles/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# C# compiler output
+*.pdb
+*.mdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.pch
+*.idb
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*.rsp
+
+# Coverage reports
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# Test results
+TestResults/
+*.trx
+
+# SQL Server local database files
+*.mdf
+*.ldf
+*.ndf
+
+# Database backups
+*.bak
+*.trn
+
+# Local configuration and secrets
+appsettings.Development.json
+appsettings.*.local.json
+*.secrets.json
+.env
+.env.*
+!.env.example
+secrets.json
+settings.properties
+
+# User-specific local files
+*.local
+*.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Publish output
+publish/
+wwwroot/
+
+# Node.js (if frontend is added later)
+node_modules/
+dist/
